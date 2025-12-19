@@ -2,6 +2,12 @@
 
 ✨ Internet of Renting adalah aplikasi web inovatif untuk penyewaan barang elektronik seperti laptop, kamera, dan gadget lainnya. Dengan antarmuka yang ramah pengguna, aplikasi ini memungkinkan customer untuk menyewa barang dengan mudah, sementara admin dapat mengelola inventori dan transaksi secara efisien. Dibangun dengan PHP, MySQL, dan Bootstrap, aplikasi ini siap digunakan untuk bisnis penyewaan elektronik!
 
+Dikembangkan oleh :
+1. Nur Halimatul Sa'diah (202312015)
+2. Mosyarofah (202412032)
+3. Yovitha Gracia Tavares (202412044)
+4. Vanesa Gladisya Mamanua (202412021)
+   
 🎯 Fitur Unggulan
     👤 Untuk Customer:
         🛒 Katalog Barang: Jelajahi koleksi barang elektronik dengan filter kategori.
