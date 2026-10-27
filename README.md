@@ -34,41 +34,6 @@ Dikembangkan oleh :
         detail_transaksi: Detail transaksi (id, transaksi_id, total_harga, durasi_hari, approved_at).
         pembayaran      : Data pembayaran (id, transaksi_id, jumlah, status, tanggal_pembayaran, metode_pembayaran).
 
-📁 Struktur Folder
-TUGAS-RPL/
-│
-├── assets/
-│   ├── css/
-│   │    └── (file-file CSS)
-│   ├── img/
-│   │    └── (file-file gambar)
-│   └── js/
-│        └── (file-file JavaScript)
-│
-├── db/
-│   └── rental_elektronik.sql
-│
-├── admin_dashboard.php
-├── config.php
-├── dashboard.php
-├── data_admin.php
-├── data_barang.php
-├── data_users.php
-├── detail_barang_admin.php
-├── detail_produk.php
-├── detail_users.php
-├── edit_barang.php
-├── index.php
-├── katalog.php
-├── kategori.php
-├── keranjang.php
-├── logout.php
-├── orderan_masuk.php
-├── README.md
-├── status_barang.php
-├── transaksi_admin.php
-├── transaksi.php
-└── users.php
 
 🔐 Login Awal
     1. Admin
